@@ -1,6 +1,7 @@
 import { execFileSync, execSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
+import { render3DSkylineSvg } from "./svg-3d.mjs";
 import {
   FLAGSHIP_PROJECTS,
   renderActivityWaveSvg,
@@ -243,6 +244,7 @@ async function fetchLiveProfileStats(token) {
     longestStreak,
     contributionsLast30Days,
     last30Days,
+    recentWeeks: cc.contributionCalendar.weeks,
     languageCount: langTotals.size,
     topLanguages,
     repoByName,
@@ -268,6 +270,7 @@ async function main() {
     written.push(writeSvg(`divider-${mode}.svg`, renderDividerSvg(mode)));
     written.push(writeSvg(`stats-dashboard-${mode}.svg`, renderStatsDashboardSvg(mode, stats)));
     written.push(writeSvg(`activity-wave-${mode}.svg`, renderActivityWaveSvg(mode, stats)));
+    written.push(writeSvg(`skyline-3d-${mode}.svg`, render3DSkylineSvg(mode, stats)));
     written.push(writeSvg(`footer-${mode}.svg`, renderFooterSvg(mode)));
 
     for (const project of FLAGSHIP_PROJECTS) {

@@ -140,6 +140,24 @@ Hi! I'm **Pham Tri Hien** (`@PhamTriHien` / `TriHienKun`) — a **Unity 6 Freshe
 </picture>
 </div>
 
+## 🧊 3D Isometric Contribution Skyline
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/skyline-3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/skyline-3d-light.svg" />
+  <img src="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/skyline-3d-dark.svg" alt="3D Isometric Contribution Skyline" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/divider-light.svg" />
+  <img src="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/divider-dark.svg" alt="" width="100%" />
+</picture>
+
+</div>
+
 ## 📊 Live GitHub Telemetry &amp; Pulse
 
 <div align="center">

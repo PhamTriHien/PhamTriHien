@@ -1,4 +1,11 @@
 import {
+  buildHero3DCore,
+  buildPerspectiveFloor,
+  buildSpinning3DDiamond,
+  render3DExtrudedText,
+  renderIsoCube,
+} from "./svg-3d.mjs";
+import {
   FONT_MONO,
   FONT_SANS,
   THEMES,
@@ -150,6 +157,35 @@ export function renderHeroSvg(mode, stats) {
     <!-- Twinkling Cosmic Particles -->
     ${starsMarkup}
 
+    <!-- Receding 3D Perspective Viewport Floor -->
+    ${buildPerspectiveFloor({
+      width: 1200,
+      yTop: 222,
+      yBottom: 340,
+      vanishX: 600,
+      vanishY: 145,
+      lineColor: isDark ? "rgba(0, 245, 255, 0.14)" : "rgba(79, 70, 229, 0.12)",
+      accentColor: isDark ? t.cyan : t.violet,
+      isDark,
+    })}
+
+    <!-- Floating 3D Shaded Isometric Mini-Cubes -->
+    <g transform="translate(745, 76)">
+      <g class="float-chip-1">
+        ${renderIsoCube(0, 0, 15, isDark ? "#67E8F9" : "#22D3EE", isDark ? "#0891B2" : "#06B6D4", isDark ? "#164E63" : "#0E7490", isDark ? "#CFFAFE" : "#FFFFFF", isDark ? 0.72 : 0.6)}
+      </g>
+    </g>
+    <g transform="translate(690, 260)">
+      <g class="float-chip-2">
+        ${renderIsoCube(0, 0, 12, isDark ? "#F472B6" : "#EC4899", isDark ? "#DB2777" : "#BE185D", isDark ? "#831843" : "#9D174D", isDark ? "#FCE7F3" : "#FFFFFF", isDark ? 0.68 : 0.56)}
+      </g>
+    </g>
+    <g transform="translate(1142, 74)">
+      <g class="float-chip-3">
+        ${renderIsoCube(0, 0, 13, isDark ? "#FDE047" : "#FBBF24", isDark ? "#F59E0B" : "#D97706", isDark ? "#92400E" : "#B45309", isDark ? "#FEF9C3" : "#FFFFFF", isDark ? 0.7 : 0.58)}
+      </g>
+    </g>
+
     <!-- Drifting Multi-Layer Neon Waves -->
     <g class="wave-slide-1" opacity="${t.waveOpacity1}">
       <path d="M 0 288 Q 150 250 300 288 T 600 288 T 900 288 T 1200 288 T 1500 288 T 1800 288 L 1800 350 L 0 350 Z" fill="url(#prism-wave-1)" />
@@ -169,8 +205,17 @@ export function renderHeroSvg(mode, stats) {
       </circle>
       <text x="36" y="20.5" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="11.5" font-weight="600" letter-spacing="1.0">UNITY 6 FRESHER  ·  BLENDER 3D  ·  VIBE CODING</text>
 
-      <!-- Main Holographic Name -->
-      <text x="0" y="102" fill="url(#prism-title)" font-family="${FONT_SANS}" font-size="60" font-weight="900" letter-spacing="-1.2" filter="${isDark ? "url(#soft-glow)" : ""}">PHAM TRI HIEN</text>
+      <!-- Main 3D Extruded Holographic Name -->
+      ${render3DExtrudedText({
+        x: 0,
+        y: 102,
+        text: "PHAM TRI HIEN",
+        fontSize: 60,
+        isDark,
+        topFill: "url(#prism-title)",
+        depthColor1: isDark ? "#6D28D9" : "#93C5FD",
+        depthColor2: isDark ? "#1E1B4B" : "#C4B5FD",
+      })}
 
       <!-- Subtitle & Handle -->
       <text x="2" y="138" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="20" font-weight="600" letter-spacing="0.2">Unity 6 Fresher Dev  ·  Blender Non-Tech  ·  Vibe Coder</text>
@@ -234,11 +279,8 @@ export function renderHeroSvg(mode, stats) {
           </circle>
         </g>
 
-        <!-- Central Glowing Hexagon Prism Core -->
-        <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="url(#core-fill)" stroke="url(#prism-stroke)" stroke-width="2.8" filter="url(#soft-glow)" />
-        <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="none" stroke="${t.border}" stroke-width="1.1" opacity="0.85" />
-        <text x="0" y="-4" text-anchor="middle" fill="url(#prism-title)" font-family="${FONT_MONO}" font-size="22" font-weight="900">&lt;/&gt;</text>
-        <text x="0" y="19" text-anchor="middle" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="12" font-weight="800" letter-spacing="2.2">PTH</text>
+        <!-- True 3D Rotating Cube + Shaded Crystal Octahedron Core -->
+        ${buildHero3DCore(t, isDark)}
       </g>
     </g>
   </g>
@@ -348,9 +390,9 @@ export function renderTerminalRibbonSvg(mode) {
 export function renderDividerSvg(mode) {
   const t = THEMES[mode];
   return `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 38" width="1200" height="38" role="presentation">
   <defs>
-    <linearGradient id="div-prism" gradientUnits="userSpaceOnUse" x1="24" y1="14" x2="1176" y2="14">
+    <linearGradient id="div-prism" gradientUnits="userSpaceOnUse" x1="24" y1="19" x2="1176" y2="19">
       <stop offset="0%" stop-color="${t.cyan}">
         <animate attributeName="stop-color" values="${t.cyan};${t.violet};${t.magenta};${t.gold};${t.emerald};${t.cyan}" dur="6s" repeatCount="indefinite" />
       </stop>
@@ -362,7 +404,7 @@ export function renderDividerSvg(mode) {
       </stop>
     </linearGradient>
     ${glowFilter("div-glow", 3)}
-    <linearGradient id="div-fade" gradientUnits="userSpaceOnUse" x1="16" y1="14" x2="1184" y2="14">
+    <linearGradient id="div-fade" gradientUnits="userSpaceOnUse" x1="16" y1="19" x2="1184" y2="19">
       <stop offset="0%" stop-color="${t.cyan}" stop-opacity="0" />
       <stop offset="14%" stop-color="${t.cyan}" stop-opacity="0.85" />
       <stop offset="38%" stop-color="${t.violet}" stop-opacity="0.95" />
@@ -383,13 +425,9 @@ export function renderDividerSvg(mode) {
     </style>
   </defs>
 
-  <rect x="16" y="12.5" width="1168" height="3" rx="1.5" fill="url(#div-fade)" opacity="0.92" />
-  <path d="M 16 14 L 1184 14" fill="none" stroke="url(#div-prism)" stroke-width="3.6" stroke-linecap="round" class="beam" filter="url(#div-glow)" />
-  <g transform="translate(600, 14)">
-    <polygon points="0,-7.5 7.5,0 0,7.5 -7.5,0" fill="url(#div-prism)" filter="url(#div-glow)">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite" />
-    </polygon>
-  </g>
+  <rect x="16" y="17.5" width="1168" height="3" rx="1.5" fill="url(#div-fade)" opacity="0.92" />
+  <path d="M 16 19 L 1184 19" fill="none" stroke="url(#div-prism)" stroke-width="3.6" stroke-linecap="round" class="beam" filter="url(#div-glow)" />
+  ${buildSpinning3DDiamond(600, 19, 13.5, "url(#div-prism)", "div-glow", "6s")}
 </svg>`;
 }
 
@@ -410,6 +448,12 @@ export function renderFooterSvg(mode) {
     <style>
       .fw1 { animation: fwSlide1 12s linear infinite; }
       .fw2 { animation: fwSlide2 16s linear infinite; }
+      .foot-float-1 { animation: footFloatY 4.8s ease-in-out infinite; }
+      .foot-float-2 { animation: footFloatY 5.4s ease-in-out infinite; animation-delay: -2.2s; }
+      @keyframes footFloatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
       @keyframes fwSlide1 {
         from { transform: translateX(0px); }
         to { transform: translateX(-600px); }
@@ -428,6 +472,28 @@ export function renderFooterSvg(mode) {
       <circle cx="240" cy="110" r="95" fill="${t.cyan}" />
       <circle cx="600" cy="115" r="105" fill="${t.magenta}" />
       <circle cx="960" cy="110" r="95" fill="${t.gold}" />
+    </g>
+
+    ${buildPerspectiveFloor({
+      width: 1200,
+      yTop: 94,
+      yBottom: 148,
+      vanishX: 600,
+      vanishY: 42,
+      lineColor: isDark ? "rgba(168, 85, 247, 0.2)" : "rgba(124, 58, 237, 0.14)",
+      accentColor: isDark ? t.cyan : t.violet,
+      isDark,
+    })}
+
+    <g transform="translate(86, 74)">
+      <g class="foot-float-1">
+        ${renderIsoCube(0, 0, 16, isDark ? "#67E8F9" : "#22D3EE", isDark ? "#0891B2" : "#06B6D4", isDark ? "#164E63" : "#0E7490", isDark ? "#CFFAFE" : "#FFFFFF", isDark ? 0.78 : 0.68)}
+      </g>
+    </g>
+    <g transform="translate(1114, 74)">
+      <g class="foot-float-2">
+        ${renderIsoCube(0, 0, 16, isDark ? "#F472B6" : "#EC4899", isDark ? "#DB2777" : "#BE185D", isDark ? "#831843" : "#9D174D", isDark ? "#FCE7F3" : "#FFFFFF", isDark ? 0.78 : 0.68)}
+      </g>
     </g>
 
     <g class="fw1" opacity="${isDark ? 0.34 : 0.24}">

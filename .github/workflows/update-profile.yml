@@ -46,6 +46,8 @@ jobs:
           test -f dist/hero-dark.svg
           test -f dist/stats-dashboard-dark.svg
           test -f dist/activity-wave-dark.svg
+          test -f dist/skyline-3d-dark.svg
+          test -f dist/skyline-3d-light.svg
           test -f dist/github-contribution-grid-snake-dark.svg
           test -f dist/github-contribution-grid-snake.svg
 

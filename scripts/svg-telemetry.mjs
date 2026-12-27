@@ -1,3 +1,4 @@
+import { renderIsoCube } from "./svg-3d.mjs";
 import {
   FONT_MONO,
   FONT_SANS,
@@ -117,6 +118,7 @@ export function renderStatsDashboardSvg(mode, stats) {
       return `
       <g transform="translate(${x}, ${y})">
         <rect x="0" y="0" width="168" height="66" rx="13" fill="${t.bgPanel}" stroke="${t.borderSoft}" stroke-width="1.2" />
+        <line x1="12" y1="1.2" x2="156" y2="1.2" stroke="rgba(255,255,255,${isDark ? "0.22" : "0.75"})" stroke-width="1.2" stroke-linecap="round" />
         <rect x="0" y="12" width="3.5" height="42" rx="1.8" fill="${m.accent}" />
         <text x="15" y="21" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="10" font-weight="700" letter-spacing="0.8">${escapeXml(m.label)}</text>
         <text x="15" y="45" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="21" font-weight="800">${escapeXml(m.value)}</text>
@@ -156,6 +158,7 @@ export function renderStatsDashboardSvg(mode, stats) {
         <rect x="0" y="23" width="${fillW}" height="8.5" rx="4.25" fill="${lang.color}">
           <animate attributeName="opacity" values="0.82;1;0.82" dur="${(3.2 + idx * 0.35).toFixed(2)}s" repeatCount="indefinite" />
         </rect>
+        <rect x="2" y="23.8" width="${Math.max(6, fillW - 4)}" height="2.8" rx="1.4" fill="#FFFFFF" opacity="${isDark ? "0.32" : "0.42"}" />
       </g>`;
     })
     .join("");
@@ -203,8 +206,20 @@ export function renderStatsDashboardSvg(mode, stats) {
     <circle cx="494" cy="35" r="4" fill="${t.emerald}" class="live-dot" />
     <text x="506" y="39" fill="${t.emerald}" font-family="${FONT_MONO}" font-size="10.5" font-weight="700">SYNCED</text>
 
-    <!-- Animated Neon Contribution Gauge -->
+    <!-- Animated 3D Multi-Axis Gyroscope Contribution Gauge -->
     <g transform="translate(106, 194)">
+      <g transform="rotate(-26)">
+        <ellipse cx="0" cy="0" rx="86" ry="26" fill="none" stroke="${t.cyan}" stroke-width="1.6" opacity="0.62" filter="${isDark ? "url(#dash-glow)" : ""}" />
+        <circle r="3.8" fill="${t.cyan}" filter="url(#dash-glow)">
+          <animateMotion dur="4.6s" repeatCount="indefinite" path="M -86 0 A 86 26 0 1 1 86 0 A 86 26 0 1 1 -86 0" />
+        </circle>
+      </g>
+      <g transform="rotate(28)">
+        <ellipse cx="0" cy="0" rx="86" ry="26" fill="none" stroke="${t.magenta}" stroke-width="1.6" opacity="0.58" filter="${isDark ? "url(#dash-glow)" : ""}" />
+        <circle r="3.5" fill="${t.magenta}" filter="url(#dash-glow)">
+          <animateMotion dur="5.8s" repeatCount="indefinite" path="M 86 0 A 86 26 0 1 1 -86 0 A 86 26 0 1 1 86 0" />
+        </circle>
+      </g>
       <circle cx="0" cy="0" r="78" fill="none" stroke="url(#dash-ring)" stroke-width="1.3" stroke-dasharray="5 8" opacity="0.55">
         <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="26s" repeatCount="indefinite" />
       </circle>
@@ -212,6 +227,7 @@ export function renderStatsDashboardSvg(mode, stats) {
       <circle cx="0" cy="0" r="${ringRadius}" fill="none" stroke="url(#dash-ring)" stroke-width="11" stroke-linecap="round"
         stroke-dasharray="${circumference.toFixed(1)}" stroke-dashoffset="${arcOffset}"
         transform="rotate(-90)" filter="${isDark ? "url(#dash-glow)" : ""}" />
+      <circle cx="0" cy="0" r="${ringRadius - 9}" fill="${t.bgCard}" fill-opacity="0.92" stroke="${t.borderSoft}" stroke-width="1" />
       <text x="0" y="4" text-anchor="middle" fill="url(#dash-prism)" font-family="${FONT_SANS}" font-size="31" font-weight="900">${escapeXml(formatNumber(stats.contributionsLastYear))}</text>
       <text x="0" y="24" text-anchor="middle" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="10" font-weight="700" letter-spacing="0.9">CONTRIBS / 1Y</text>
     </g>
@@ -297,6 +313,17 @@ export function renderActivityWaveSvg(mode, stats) {
   const peak = days.reduce((best, cur) => (cur.count >= best.count ? cur : best), days[0] || { count: 0, date: "" });
   const peakShortDate = peak.date ? peak.date.slice(5) : "";
 
+  const topPeaks = [...points]
+    .filter((p) => p.count > 0)
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 5);
+  const dropBeamsMarkup = topPeaks
+    .map(
+      (p) =>
+        `<line x1="${p.x.toFixed(1)}" y1="${p.y.toFixed(1)}" x2="${p.x.toFixed(1)}" y2="${bottom}" stroke="${p.date === peak.date ? t.magenta : t.cyan}" stroke-width="${p.date === peak.date ? "2.0" : "1.2"}" stroke-dasharray="3 4" opacity="${isDark ? (p.date === peak.date ? "0.72" : "0.38") : (p.date === peak.date ? "0.62" : "0.32")}" />`
+    )
+    .join("");
+
   const gridLevels = [0, 0.25, 0.5, 0.75, 1];
   const gridMarkup = gridLevels
     .map((ratio) => {
@@ -326,7 +353,12 @@ export function renderActivityWaveSvg(mode, stats) {
           <animate attributeName="r" values="6;14;6" dur="2.4s" repeatCount="indefinite" />
           <animate attributeName="opacity" values="0.85;0.05;0.85" dur="2.4s" repeatCount="indefinite" />
         </circle>
-        <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="5" fill="${t.magenta}" stroke="${t.bgCard}" stroke-width="2" filter="url(#wave-glow)" />`;
+        <g transform="translate(${p.x.toFixed(1)}, ${p.y.toFixed(1)})">
+          <polygon points="0,-8.5 7.5,0 0,8.5 -7.5,0" fill="${t.magenta}" stroke="#FFFFFF" stroke-width="1.1" filter="url(#wave-glow)">
+            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite" />
+          </polygon>
+          <polygon points="0,-8.5 7.5,0 0,0" fill="#FFFFFF" fill-opacity="0.38" />
+        </g>`;
       }
       return `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3.4" fill="${t.cyan}" stroke="${t.bgCard}" stroke-width="1.5" />`;
     })
@@ -377,8 +409,13 @@ export function renderActivityWaveSvg(mode, stats) {
     ${gridMarkup}
 
     <g clip-path="url(#plot-clip)">
+      ${dropBeamsMarkup}
       <path d="${areaPath}" fill="url(#wave-area)" />
-      <path d="${clampedPath}" fill="none" stroke="url(#wave-prism)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="${isDark ? "url(#wave-glow)" : ""}" />
+      <!-- 3D Dual-Ribbon Extruded Depth Shadow -->
+      <g transform="translate(0, 10)" opacity="0.38">
+        <path d="${clampedPath}" fill="none" stroke="${t.magenta}" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <path d="${clampedPath}" fill="none" stroke="url(#wave-prism)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" filter="${isDark ? "url(#wave-glow)" : ""}" />
       <path d="${clampedPath}" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="${isDark ? 0.85 : 0.65}" class="pulse-line" />
       ${nodesMarkup}
     </g>
@@ -438,6 +475,11 @@ export function renderProjectCardSvg(mode, project, repoData) {
     </linearGradient>
     ${glowFilter("card-glow", 3)}
     ${softBlurFilter("card-orb", 38)}
+    <linearGradient id="card-bevel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="${isDark ? "0.14" : "0.7"}" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="icon-tile-clip"><rect x="0" y="0" width="40" height="40" rx="12" /></clipPath>
     <style>
       .card-beam {
         stroke-dasharray: 140 1420;
@@ -457,12 +499,19 @@ export function renderProjectCardSvg(mode, project, repoData) {
       <circle cx="80" cy="176" r="80" fill="${c2}" />
     </g>
 
-    <!-- Top Animated Gradient Ribbon -->
+    <!-- Top Animated Gradient Ribbon & 3D Glassmorphic Inner Bevel -->
     <rect x="2" y="2" width="580" height="4.5" fill="url(#accent-grad)" />
+    <rect x="2" y="6.5" width="580" height="22" fill="url(#card-bevel)" opacity="0.65" />
 
-    <!-- Icon Tile -->
+    <!-- Subtle Floating 3D Shaded Isometric Accent Cube -->
+    ${renderIsoCube(528, 122, 11, c1, c2, isDark ? "#0F172A" : "#E2E8F0", isDark ? "#FFFFFF" : c1, 0.32)}
+
+    <!-- Icon Tile with 3D Glossy Diagonal Reflection -->
     <g transform="translate(24, 24)">
       <rect x="0" y="0" width="40" height="40" rx="12" fill="${t.bgPanel}" stroke="${c1}" stroke-opacity="0.55" stroke-width="1.3" />
+      <g clip-path="url(#icon-tile-clip)">
+        <polygon points="-4,26 24,-4 36,-4 -4,38" fill="#FFFFFF" opacity="${isDark ? "0.1" : "0.45"}" />
+      </g>
       ${renderProjectIcon(project.icon, c1)}
     </g>
 
