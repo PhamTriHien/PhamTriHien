@@ -188,32 +188,20 @@ Hi! I'm **Pham Tri Hien** (`@PhamTriHien` / `TriHienKun`) — a **Unity 6 Freshe
 
 <div align="center">
 
-<!-- Game Dev, 3D & Core Languages (13 icons) -->
+<!-- Core Stack (7 icons) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity%2Cblender%2Ccs%2Crust%2Cdart%2Cflutter%2Cts%2Cjs%2Cpy%2Cc%2Ccpp%2Ckotlin%2Creact&perline=13&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=unity%2Cblender%2Ccs%2Crust%2Cdart%2Cflutter%2Cts%2Cjs%2Cpy%2Cc%2Ccpp%2Ckotlin%2Creact&perline=13&theme=light" />
-  <img src="https://skillicons.dev/icons?i=unity%2Cblender%2Ccs%2Crust%2Cdart%2Cflutter%2Cts%2Cjs%2Cpy%2Cc%2Ccpp%2Ckotlin%2Creact&perline=13&theme=dark" alt="Game Dev, 3D and Core Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity%2Cblender%2Ccs%2Crust%2Cflutter%2Cts%2Cgit&perline=7&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=unity%2Cblender%2Ccs%2Crust%2Cflutter%2Cts%2Cgit&perline=7&theme=light" />
+  <img src="https://skillicons.dev/icons?i=unity%2Cblender%2Ccs%2Crust%2Cflutter%2Cts%2Cgit&perline=7&theme=dark" alt="Core Game Dev, 3D and Coding Stack" />
 </picture>
 
 <br />
 
-<!-- Backends, Databases, Cloud & Tooling (13 icons) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cpostgres%2Csqlite%2Csupabase%2Cdocker%2Cterraform%2Clinux%2Cpowershell%2Cgit%2Cgithubactions%2Ccloudflare&perline=13&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cpostgres%2Csqlite%2Csupabase%2Cdocker%2Cterraform%2Clinux%2Cpowershell%2Cgit%2Cgithubactions%2Ccloudflare&perline=13&theme=light" />
-  <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cpostgres%2Csqlite%2Csupabase%2Cdocker%2Cterraform%2Clinux%2Cpowershell%2Cgit%2Cgithubactions%2Ccloudflare&perline=13&theme=dark" alt="Backend, Database, Cloud and Tooling" />
-</picture>
-
-<br />
-
-<!-- Focus & Creative Specialties -->
+<!-- Focus Badges -->
 <p align="center">
   <img src="https://img.shields.io/badge/Unity%206-Fresher%20Dev-00C2FF?style=for-the-badge&logo=unity&logoColor=white&labelColor=0D1117" alt="Unity 6 Fresher" />
   <img src="https://img.shields.io/badge/Blender-Non--Tech%203D-F5792A?style=for-the-badge&logo=blender&logoColor=white&labelColor=0D1117" alt="Blender Non-Tech" />
   <img src="https://img.shields.io/badge/Vibe%20Coding-Rapid%20Builds-FF2E93?style=for-the-badge&logoColor=white&labelColor=0D1117" alt="Vibe Coding" />
-  <img src="https://img.shields.io/badge/C%23-Game%20Scripting-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=0D1117" alt="C# Game Scripting" />
-  <img src="https://img.shields.io/badge/egui%20%C2%B7%20wgpu-Native%20Rust%20UI-10B981?style=for-the-badge&logo=rust&logoColor=white&labelColor=0D1117" alt="egui wgpu" />
-  <img src="https://img.shields.io/badge/DirectX%2011-GPU%20Capture-F59E0B?style=for-the-badge&logo=windows&logoColor=white&labelColor=0D1117" alt="DirectX 11" />
 </p>
 
 <picture>
