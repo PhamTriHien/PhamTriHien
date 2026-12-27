@@ -11,10 +11,9 @@ import {
 export function renderHeroSvg(mode, stats) {
   const t = THEMES[mode];
   const isDark = mode === "dark";
-  const topLang = stats.topLanguages[0] || { name: "Rust", percent: 42.8 };
-  const contribLabel = `${stats.contributionsLastYear} CONTRIBS / YEAR`;
-  const repoLabel = `${stats.publicRepos} PUBLIC REPOS`;
-  const rustLabel = `${topLang.name.toUpperCase()} ${topLang.percent.toFixed(1)}%`;
+  const chip1Label = "UNITY 6 · C#";
+  const chip2Label = "BLENDER 3D";
+  const chip3Label = `VIBE CODING · ${stats.publicRepos} REPOS`;
 
   const starCoords = [
     { x: 96, y: 58, r: 1.8, d: "3.2s", c: t.cyan },
@@ -41,7 +40,7 @@ export function renderHeroSvg(mode, stats) {
     .join("");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Pham Tri Hien — Systems, Native Desktop &amp; Cross-Platform Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Pham Tri Hien — Unity 6 Fresher Dev, Blender Non-Tech &amp; Vibe Coder">
   <defs>
     <clipPath id="hero-clip">
       <rect x="2" y="2" width="1196" height="336" rx="26" />
@@ -162,42 +161,42 @@ export function renderHeroSvg(mode, stats) {
     <!-- Left Content Column -->
     <g transform="translate(56, 52)">
       <!-- Live Status Pill -->
-      <rect x="0" y="0" width="386" height="32" rx="16" fill="${t.bgPill}" stroke="${t.border}" stroke-width="1.2" />
+      <rect x="0" y="0" width="388" height="32" rx="16" fill="${t.bgPill}" stroke="${t.border}" stroke-width="1.2" />
       <circle cx="18" cy="16" r="5" fill="${t.emerald}" filter="url(#soft-glow)" class="pulse-led" />
       <circle cx="18" cy="16" r="9" fill="none" stroke="${t.emerald}" stroke-width="1.2" opacity="0.5">
         <animate attributeName="r" values="5;12;5" dur="2.2s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.7;0;0.7" dur="2.2s" repeatCount="indefinite" />
       </circle>
-      <text x="36" y="20.5" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="11.5" font-weight="600" letter-spacing="1.1">BUILDING NATIVE &amp; CROSS-PLATFORM SYSTEMS</text>
+      <text x="36" y="20.5" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="11.5" font-weight="600" letter-spacing="1.0">UNITY 6 FRESHER  ·  BLENDER 3D  ·  VIBE CODING</text>
 
       <!-- Main Holographic Name -->
       <text x="0" y="102" fill="url(#prism-title)" font-family="${FONT_SANS}" font-size="60" font-weight="900" letter-spacing="-1.2" filter="${isDark ? "url(#soft-glow)" : ""}">PHAM TRI HIEN</text>
 
       <!-- Subtitle & Handle -->
-      <text x="2" y="138" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="20" font-weight="600" letter-spacing="0.2">Systems, Native Desktop &amp; Full-Stack Software Engineer</text>
-      <text x="2" y="168" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="13.5" font-weight="500">@PhamTriHien  •  TriHienKun  •  Rust · Flutter · C# · TypeScript · Cloud HA</text>
+      <text x="2" y="138" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="20" font-weight="600" letter-spacing="0.2">Unity 6 Fresher Dev  ·  Blender Non-Tech  ·  Vibe Coder</text>
+      <text x="2" y="168" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="13.5" font-weight="500">@PhamTriHien  •  TriHienKun  •  Unity 6 · C# · Blender · AI Vibe Coding</text>
 
       <!-- Colorful Glass Highlight Chips -->
       <g transform="translate(0, 194)">
         <g transform="translate(0, 0)">
           <g class="float-chip-1">
-            <rect x="0" y="0" width="160" height="36" rx="11" fill="${t.bgPanel}" stroke="${t.cyan}" stroke-opacity="0.65" stroke-width="1.3" />
+            <rect x="0" y="0" width="144" height="36" rx="11" fill="${t.bgPanel}" stroke="${t.cyan}" stroke-opacity="0.65" stroke-width="1.3" />
             <circle cx="17" cy="18" r="4" fill="${t.cyan}" />
-            <text x="30" y="22.5" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="12" font-weight="700">${escapeXml(rustLabel)}</text>
+            <text x="30" y="22.5" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="12" font-weight="700">${escapeXml(chip1Label)}</text>
           </g>
         </g>
-        <g transform="translate(174, 0)">
+        <g transform="translate(158, 0)">
           <g class="float-chip-2">
-            <rect x="0" y="0" width="176" height="36" rx="11" fill="${t.bgPanel}" stroke="${t.magenta}" stroke-opacity="0.65" stroke-width="1.3" />
+            <rect x="0" y="0" width="140" height="36" rx="11" fill="${t.bgPanel}" stroke="${t.magenta}" stroke-opacity="0.65" stroke-width="1.3" />
             <circle cx="17" cy="18" r="4" fill="${t.magenta}" />
-            <text x="30" y="22.5" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="12" font-weight="700">${escapeXml(repoLabel)}</text>
+            <text x="30" y="22.5" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="12" font-weight="700">${escapeXml(chip2Label)}</text>
           </g>
         </g>
-        <g transform="translate(364, 0)">
+        <g transform="translate(312, 0)">
           <g class="float-chip-3">
-            <rect x="0" y="0" width="196" height="36" rx="11" fill="${t.bgPanel}" stroke="${t.emerald}" stroke-opacity="0.65" stroke-width="1.3" />
+            <rect x="0" y="0" width="222" height="36" rx="11" fill="${t.bgPanel}" stroke="${t.emerald}" stroke-opacity="0.65" stroke-width="1.3" />
             <circle cx="17" cy="18" r="4" fill="${t.emerald}" />
-            <text x="30" y="22.5" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="12" font-weight="700">${escapeXml(contribLabel)}</text>
+            <text x="30" y="22.5" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="12" font-weight="700">${escapeXml(chip3Label)}</text>
           </g>
         </g>
       </g>
@@ -258,22 +257,22 @@ export function renderTerminalRibbonSvg(mode) {
   const lines = [
     {
       cmd: "whoami --role",
-      out: "Rust Systems & Native GPU Desktop Engineer (egui · wgpu · libmpv)",
+      out: "Unity 6 Fresher Developer (C# · Gameplay · 2D/3D Game Dev)",
       accent: t.cyan,
     },
     {
-      cmd: "stack --cross-platform",
-      out: "Flutter · Dart · Node.js Express 5 · FastAPI · PostgreSQL · Supabase",
+      cmd: "creative --3d",
+      out: "Blender Non-Tech · 3D Modeling, Assets & Scene Crafting",
       accent: t.magenta,
     },
     {
-      cmd: "focus --craft",
-      out: "Zero-Bloat Native Clients (5.6 MB Idle RAM) · AI Gateways · Cloud HA",
+      cmd: "workflow --mode",
+      out: "Vibe Coding · Shipping Rust, Flutter & Web Side Projects with AI",
       accent: t.emerald,
     },
     {
-      cmd: "mission --shipping",
-      out: "Turning Electron-heavy workflows into silky 60 FPS native software",
+      cmd: "status --level",
+      out: "Learning fast, experimenting daily & building fun products",
       accent: t.gold,
     },
   ];
@@ -438,8 +437,8 @@ export function renderFooterSvg(mode) {
       <path d="M 0 102 Q 150 66 300 102 T 600 102 T 900 102 T 1200 102 T 1500 102 T 1800 102 L 1800 156 L 0 156 Z" fill="url(#foot-prism-rev)" />
     </g>
 
-    <text x="600" y="54" text-anchor="middle" fill="url(#foot-prism)" font-family="${FONT_SANS}" font-size="22" font-weight="800" letter-spacing="0.4" filter="${isDark ? "url(#foot-glow)" : ""}">Thanks for stopping by — Let&apos;s build something fast &amp; memorable</text>
-    <text x="600" y="84" text-anchor="middle" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="13" font-weight="500">Native Speed  •  Clean Architecture  •  Cross-Platform Craftsmanship  •  @PhamTriHien</text>
+    <text x="600" y="54" text-anchor="middle" fill="url(#foot-prism)" font-family="${FONT_SANS}" font-size="22" font-weight="800" letter-spacing="0.4" filter="${isDark ? "url(#foot-glow)" : ""}">Thanks for stopping by — Let&apos;s build cool games &amp; vibe-coded apps</text>
+    <text x="600" y="84" text-anchor="middle" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="13" font-weight="500">Unity 6 Fresher  •  Blender Non-Tech  •  Vibe Coding  •  @PhamTriHien</text>
   </g>
 
   <rect x="2" y="2" width="1196" height="144" rx="22" fill="none" stroke="url(#foot-prism)" stroke-width="1.6" opacity="0.7" />
