@@ -46,11 +46,11 @@
 
 ## ✨ About Me
 
-Hi! I'm **Pham Tri Hien** (`@PhamTriHien` / `TriHienKun`) — a **Unity 6 Fresher Developer**, **Blender Non-Tech 3D creator**, and **Vibe Coder** passionate about turning ideas into playable games, lightweight native apps, and creative tools.
+Hi! I'm **Pham Tri Hien** (`@PhamTriHien` / `TriHienKun`) — a **Unity 6 Fresher**, **Blender (Non-Tech)** 3D hobbyist, and **Vibe Coder** building games, desktop tools, and cross-platform side projects.
 
-- 🎮 **Unity 6 Fresher** — Growing in **Unity 6** &amp; **C#** gameplay scripting, 2D/3D mechanics, shaders, and game modding.
-- 🎨 **Blender (Non-Tech)** — Exploring 3D modeling, stylized assets, and visual scene crafting in **Blender** from a creative, non-technical angle.
-- ✨ **Vibe Coding Builder** — Embracing AI-assisted workflows to rapidly build and ship real desktop clients (`Rust`), mobile/web apps (`Flutter`, `TypeScript`), launchers, and side projects.
+- 🎮 **Unity 6 Fresher** — Learning **Unity 6** &amp; **C#** gameplay scripting, 2D/3D mechanics, shaders, and game mods.
+- 🎨 **Blender (Non-Tech)** — Exploring 3D modeling, stylized assets, and scene layout in **Blender**.
+- ⚡ **Vibe Coding** — Prototyping and shipping lightweight native apps (`Rust`, `C#`), mobile/web apps (`Flutter`, `TypeScript`), and game launchers.
 
 <div align="center">
 <picture>
@@ -62,7 +62,7 @@ Hi! I'm **Pham Tri Hien** (`@PhamTriHien` / `TriHienKun`) — a **Unity 6 Freshe
 
 ## 🚀 Featured Projects
 
-> A mix of vibe-coded native apps, game launchers, and cross-platform experiments I've built &amp; shipped.
+> Selected desktop apps, game launchers, and cross-platform side projects I've built &amp; shipped.
 
 <p align="center">
   <a href="https://github.com/PhamTriHien/ZaloRust">
@@ -99,24 +99,24 @@ Hi! I'm **Pham Tri Hien** (`@PhamTriHien` / `TriHienKun`) — a **Unity 6 Freshe
 </p>
 
 <p align="center">
-  <a href="https://github.com/PhamTriHien/THK_Router">
+  <a href="https://github.com/PhamTriHien/TriHienKun_Terraria_Laucher">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-thk-router-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-thk-router-light.svg" />
-      <img src="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-thk-router-dark.svg" alt="THK_Router" width="48.8%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-terraria-launcher-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-terraria-launcher-light.svg" />
+      <img src="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-terraria-launcher-dark.svg" alt="TriHienKun_Terraria_Laucher" width="48.8%" />
     </picture>
   </a>&nbsp;
-  <a href="https://github.com/PhamTriHien/antigravity-suite">
+  <a href="https://github.com/PhamTriHien/ToolRecorderPro">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-antigravity-suite-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-antigravity-suite-light.svg" />
-      <img src="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-antigravity-suite-dark.svg" alt="antigravity-suite" width="48.8%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-tool-recorder-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-tool-recorder-light.svg" />
+      <img src="https://raw.githubusercontent.com/PhamTriHien/PhamTriHien/output/card-tool-recorder-dark.svg" alt="ToolRecorderPro" width="48.8%" />
     </picture>
   </a>
 </p>
 
 <details>
-<summary><b>🌟 Explore More Game Dev &amp; Vibe-Coded Builds (9+ Repositories)</b></summary>
+<summary><b>🌟 Explore More Game Dev &amp; Side Projects (7+ Repositories)</b></summary>
 
 <br />
 
@@ -125,10 +125,8 @@ Hi! I'm **Pham Tri Hien** (`@PhamTriHien` / `TriHienKun`) — a **Unity 6 Freshe
 | [**CapstoneProject**](https://github.com/PhamTriHien/CapstoneProject) | `Unity · C# · ShaderLab` | Unity capstone game project with custom shaders &amp; C# gameplay setup |
 | [**project_dragonboy250_PC_Mod**](https://github.com/PhamTriHien/project_dragonboy250_PC_Mod) | `C#` | PC game client mod &amp; tooling built in C# |
 | [**Game-Pixel-RPG-Hero**](https://github.com/PhamTriHien/Game-Pixel-RPG-Hero) | `TypeScript` | Pixel-art RPG Hero web game |
-| [**TriHienKun_Terraria_Laucher**](https://github.com/PhamTriHien/TriHienKun_Terraria_Laucher) | `Rust` | Desktop launcher for Terraria 1.4.5.8 &amp; tModLoader (`egui` / `wgpu`) |
 | [**AppGiaoHangGPS_Project**](https://github.com/PhamTriHien/AppGiaoHangGPS_Project) | `Flutter · Dart` | GO-MAU real-time GPS delivery app with Supabase PostgreSQL &amp; SQLite offline queue |
 | [**J5Hienloader_Project**](https://github.com/PhamTriHien/J5Hienloader_Project) | `C · C++ · Dart` | Universal J2ME emulator targeting Windows, Android, iOS &amp; ChromeOS |
-| [**ToolRecorderPro**](https://github.com/PhamTriHien/ToolRecorderPro) | `C# · DirectX 11` | GPU-accelerated screen recorder (`NVENC`/`AMF`/`QSV`) with window &amp; taskbar exclusion |
 | [**nextcloud-ha-cloud-2324802010216**](https://github.com/PhamTriHien/nextcloud-ha-cloud-2324802010216) | `HCL · Shell · Python` | Nextcloud HA SaaS on OpenStack KVM, Tailscale VPN &amp; Cloudflare Tunnel |
 | [**mangastore-vps-2324802010216**](https://github.com/PhamTriHien/mangastore-vps-2324802010216) | `TypeScript · Python` | Full-stack MangaStore with React 19, FastAPI &amp; PostgreSQL on Ubuntu 24.04 LTS |
 
@@ -194,7 +192,7 @@ Hi! I'm **Pham Tri Hien** (`@PhamTriHien` / `TriHienKun`) — a **Unity 6 Freshe
 <p align="center">
   <img src="https://img.shields.io/badge/Unity%206-Fresher%20Dev-00C2FF?style=for-the-badge&logo=unity&logoColor=white&labelColor=0D1117" alt="Unity 6 Fresher" />
   <img src="https://img.shields.io/badge/Blender-Non--Tech%203D-F5792A?style=for-the-badge&logo=blender&logoColor=white&labelColor=0D1117" alt="Blender Non-Tech" />
-  <img src="https://img.shields.io/badge/Vibe%20Coding-AI--Assisted-FF2E93?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=0D1117" alt="Vibe Coding" />
+  <img src="https://img.shields.io/badge/Vibe%20Coding-Rapid%20Builds-FF2E93?style=for-the-badge&logoColor=white&labelColor=0D1117" alt="Vibe Coding" />
   <img src="https://img.shields.io/badge/C%23-Game%20Scripting-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=0D1117" alt="C# Game Scripting" />
   <img src="https://img.shields.io/badge/egui%20%C2%B7%20wgpu-Native%20Rust%20UI-10B981?style=for-the-badge&logo=rust&logoColor=white&labelColor=0D1117" alt="egui wgpu" />
   <img src="https://img.shields.io/badge/DirectX%2011-GPU%20Capture-F59E0B?style=for-the-badge&logo=windows&logoColor=white&labelColor=0D1117" alt="DirectX 11" />

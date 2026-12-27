@@ -45,31 +45,31 @@ export const FLAGSHIP_PROJECTS = [
     slug: "movie-platform",
     repo: "movie-platform",
     category: "FULL-STACK",
-    tagline: "Multi-platform movie streaming suite with 21 live sources & AI dubbing",
+    tagline: "Cross-platform movie streaming suite with 21 live sources & Vietsub",
     chips: ["Flutter 3", "Express 5 API", "HLS · Widevine"],
     accentDark: ["#A855F7", "#FF2E93"],
     accentLight: ["#7C3AED", "#DB2777"],
     icon: "film",
   },
   {
-    slug: "thk-router",
-    repo: "THK_Router",
-    category: "AI GATEWAY",
-    tagline: "Rust AI LLM Gateway & protocol interceptor for multi-provider routing",
-    chips: ["OpenAI · Claude", "Gemini API", "Direct Hook"],
+    slug: "terraria-launcher",
+    repo: "TriHienKun_Terraria_Laucher",
+    category: "GAME LAUNCHER",
+    tagline: "Desktop launcher & server manager for Terraria 1.4.5.8 & tModLoader",
+    chips: ["Rust · egui", "tModLoader", "Server Profiles"],
     accentDark: ["#FFB800", "#FF4D8D"],
     accentLight: ["#D97706", "#E11D48"],
-    icon: "router",
+    icon: "cube",
   },
   {
-    slug: "antigravity-suite",
-    repo: "antigravity-suite",
-    category: "DEV TOOLING",
-    tagline: "Ultra-low-RAM (~1 MB) Rust CDP theme engine, PowerTools & gateway",
-    chips: ["Rust CDP", "8 Live Themes", "Local Gateway"],
+    slug: "tool-recorder",
+    repo: "ToolRecorderPro",
+    category: "DESKTOP TOOL",
+    tagline: "DirectX 11 GPU screen recorder with window exclusion & video editor",
+    chips: ["C# · DX11", "NVENC · QSV", "Capture Exclude"],
     accentDark: ["#38BDF8", "#C084FC"],
     accentLight: ["#0284C7", "#9333EA"],
-    icon: "spark",
+    icon: "record",
   },
 ];
 
@@ -83,8 +83,8 @@ function renderProjectIcon(icon, color) {
       return `<polygon points="20,10 30,15.5 30,26.5 20,32 10,26.5 10,15.5" fill="none" stroke="${color}" stroke-width="2.1" stroke-linejoin="round" /><polyline points="10,15.5 20,21 30,15.5" fill="none" stroke="${color}" stroke-width="1.9" /><line x1="20" y1="21" x2="20" y2="32" stroke="${color}" stroke-width="1.9" />`;
     case "film":
       return `<rect x="10" y="12" width="20" height="17" rx="3" fill="none" stroke="${color}" stroke-width="2.1" /><line x1="15" y1="12" x2="15" y2="29" stroke="${color}" stroke-width="1.7" /><line x1="25" y1="12" x2="25" y2="29" stroke="${color}" stroke-width="1.7" /><line x1="10" y1="17.5" x2="30" y2="17.5" stroke="${color}" stroke-width="1.5" /><line x1="10" y1="23.5" x2="30" y2="23.5" stroke="${color}" stroke-width="1.5" />`;
-    case "router":
-      return `<circle cx="20" cy="21" r="3.2" fill="${color}" /><circle cx="11.5" cy="14" r="2.2" fill="none" stroke="${color}" stroke-width="1.9" /><circle cx="28.5" cy="14" r="2.2" fill="none" stroke="${color}" stroke-width="1.9" /><circle cx="11.5" cy="28" r="2.2" fill="none" stroke="${color}" stroke-width="1.9" /><circle cx="28.5" cy="28" r="2.2" fill="none" stroke="${color}" stroke-width="1.9" /><line x1="13.3" y1="15.4" x2="17.5" y2="18.8" stroke="${color}" stroke-width="1.8" /><line x1="26.7" y1="15.4" x2="22.5" y2="18.8" stroke="${color}" stroke-width="1.8" /><line x1="13.3" y1="26.6" x2="17.5" y2="23.2" stroke="${color}" stroke-width="1.8" /><line x1="26.7" y1="26.6" x2="22.5" y2="23.2" stroke="${color}" stroke-width="1.8" />`;
+    case "record":
+      return `<circle cx="20" cy="20.5" r="9.5" fill="none" stroke="${color}" stroke-width="2.1" /><circle cx="20" cy="20.5" r="4.5" fill="${color}" />`;
     default:
       return `<polygon points="20,10 22.8,17.8 30.6,20.5 22.8,23.2 20,31 17.2,23.2 9.4,20.5 17.2,17.8" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" /><circle cx="20" cy="20.5" r="2.2" fill="${color}" />`;
   }

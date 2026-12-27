@@ -174,7 +174,7 @@ export function renderHeroSvg(mode, stats) {
 
       <!-- Subtitle & Handle -->
       <text x="2" y="138" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="20" font-weight="600" letter-spacing="0.2">Unity 6 Fresher Dev  ·  Blender Non-Tech  ·  Vibe Coder</text>
-      <text x="2" y="168" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="13.5" font-weight="500">@PhamTriHien  •  TriHienKun  •  Unity 6 · C# · Blender · AI Vibe Coding</text>
+      <text x="2" y="168" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="13.5" font-weight="500">@PhamTriHien  •  TriHienKun  •  Unity 6 · C# · Blender · Game &amp; App Dev</text>
 
       <!-- Colorful Glass Highlight Chips -->
       <g transform="translate(0, 194)">
@@ -266,13 +266,13 @@ export function renderTerminalRibbonSvg(mode) {
       accent: t.magenta,
     },
     {
-      cmd: "workflow --mode",
-      out: "Vibe Coding · Shipping Rust, Flutter & Web Side Projects with AI",
+      cmd: "workflow --build",
+      out: "Vibe Coding · Rapid Prototyping Desktop, Mobile & Game Tools",
       accent: t.emerald,
     },
     {
-      cmd: "status --level",
-      out: "Learning fast, experimenting daily & building fun products",
+      cmd: "status --focus",
+      out: "Learning Unity 6 daily & shipping fun side projects",
       accent: t.gold,
     },
   ];
@@ -437,7 +437,7 @@ export function renderFooterSvg(mode) {
       <path d="M 0 102 Q 150 66 300 102 T 600 102 T 900 102 T 1200 102 T 1500 102 T 1800 102 L 1800 156 L 0 156 Z" fill="url(#foot-prism-rev)" />
     </g>
 
-    <text x="600" y="54" text-anchor="middle" fill="url(#foot-prism)" font-family="${FONT_SANS}" font-size="22" font-weight="800" letter-spacing="0.4" filter="${isDark ? "url(#foot-glow)" : ""}">Thanks for stopping by — Let&apos;s build cool games &amp; vibe-coded apps</text>
+    <text x="600" y="54" text-anchor="middle" fill="url(#foot-prism)" font-family="${FONT_SANS}" font-size="22" font-weight="800" letter-spacing="0.4" filter="${isDark ? "url(#foot-glow)" : ""}">Thanks for stopping by — Let&apos;s build fun games &amp; cool projects</text>
     <text x="600" y="84" text-anchor="middle" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="13" font-weight="500">Unity 6 Fresher  •  Blender Non-Tech  •  Vibe Coding  •  @PhamTriHien</text>
   </g>
 
