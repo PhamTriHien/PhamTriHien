@@ -363,27 +363,29 @@ export function renderDividerSvg(mode) {
       </stop>
     </linearGradient>
     ${glowFilter("div-glow", 3)}
-    <linearGradient id="div-fade" gradientUnits="userSpaceOnUse" x1="24" y1="14" x2="1176" y2="14">
+    <linearGradient id="div-fade" gradientUnits="userSpaceOnUse" x1="16" y1="14" x2="1184" y2="14">
       <stop offset="0%" stop-color="${t.cyan}" stop-opacity="0" />
-      <stop offset="18%" stop-color="${t.cyan}" stop-opacity="0.7" />
-      <stop offset="50%" stop-color="${t.magenta}" stop-opacity="0.9" />
-      <stop offset="82%" stop-color="${t.gold}" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="${t.gold}" stop-opacity="0" />
+      <stop offset="14%" stop-color="${t.cyan}" stop-opacity="0.85" />
+      <stop offset="38%" stop-color="${t.violet}" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="${t.magenta}" stop-opacity="1" />
+      <stop offset="68%" stop-color="${t.gold}" stop-opacity="0.92" />
+      <stop offset="86%" stop-color="${t.emerald}" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="${t.emerald}" stop-opacity="0" />
     </linearGradient>
     <style>
       .beam {
-        stroke-dasharray: 220 1200;
-        animation: beamSweep 3.8s linear infinite;
+        stroke-dasharray: 260 1200;
+        animation: beamSweep 3.6s linear infinite;
       }
       @keyframes beamSweep {
-        from { stroke-dashoffset: 1420; }
+        from { stroke-dashoffset: 1460; }
         to { stroke-dashoffset: 0; }
       }
     </style>
   </defs>
 
-  <rect x="24" y="13" width="1152" height="2" rx="1" fill="url(#div-fade)" opacity="0.78" />
-  <path d="M 24 14 L 1176 14" fill="none" stroke="url(#div-prism)" stroke-width="3" stroke-linecap="round" class="beam" filter="url(#div-glow)" />
+  <rect x="16" y="12.5" width="1168" height="3" rx="1.5" fill="url(#div-fade)" opacity="0.92" />
+  <path d="M 16 14 L 1184 14" fill="none" stroke="url(#div-prism)" stroke-width="3.6" stroke-linecap="round" class="beam" filter="url(#div-glow)" />
   <g transform="translate(600, 14)">
     <polygon points="0,-7.5 7.5,0 0,7.5 -7.5,0" fill="url(#div-prism)" filter="url(#div-glow)">
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite" />

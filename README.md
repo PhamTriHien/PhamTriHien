@@ -168,20 +168,20 @@ Software engineer focused on **ultra-lightweight native software**, **cross-plat
 
 <div align="center">
 
-<!-- Core Languages & App Frameworks -->
+<!-- Core Languages & App Frameworks (13 icons) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,dart,cs,c,cpp,ts,js,py,kotlin,flutter,react,nodejs&perline=12&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,dart,cs,c,cpp,ts,js,py,kotlin,flutter,react,nodejs&perline=12&theme=light" />
-  <img src="https://skillicons.dev/icons?i=rust,dart,cs,c,cpp,ts,js,py,kotlin,flutter,react,nodejs&perline=12&theme=dark" alt="Languages and Core Frameworks" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cdart%2Ccs%2Cc%2Ccpp%2Cts%2Cjs%2Cpy%2Ckotlin%2Cflutter%2Creact%2Cnodejs%2Cexpress&perline=13&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cdart%2Ccs%2Cc%2Ccpp%2Cts%2Cjs%2Cpy%2Ckotlin%2Cflutter%2Creact%2Cnodejs%2Cexpress&perline=13&theme=light" />
+  <img src="https://skillicons.dev/icons?i=rust%2Cdart%2Ccs%2Cc%2Ccpp%2Cts%2Cjs%2Cpy%2Ckotlin%2Cflutter%2Creact%2Cnodejs%2Cexpress&perline=13&theme=dark" alt="Languages and Core Frameworks" />
 </picture>
 
 <br />
 
-<!-- Backends, Databases, Cloud & Tooling -->
+<!-- Backends, Databases, Cloud & Tooling (13 icons) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express,fastapi,postgres,sqlite,supabase,redis,docker,terraform,linux,powershell,bash,git,githubactions,cloudflare&perline=14&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=express,fastapi,postgres,sqlite,supabase,redis,docker,terraform,linux,powershell,bash,git,githubactions,cloudflare&perline=14&theme=light" />
-  <img src="https://skillicons.dev/icons?i=express,fastapi,postgres,sqlite,supabase,redis,docker,terraform,linux,powershell,bash,git,githubactions,cloudflare&perline=14&theme=dark" alt="Backend, Database, Cloud and Tooling" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cpostgres%2Csqlite%2Csupabase%2Credis%2Cdocker%2Cterraform%2Clinux%2Cpowershell%2Cbash%2Cgit%2Cgithubactions%2Ccloudflare&perline=13&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Cpostgres%2Csqlite%2Csupabase%2Credis%2Cdocker%2Cterraform%2Clinux%2Cpowershell%2Cbash%2Cgit%2Cgithubactions%2Ccloudflare&perline=13&theme=light" />
+  <img src="https://skillicons.dev/icons?i=fastapi%2Cpostgres%2Csqlite%2Csupabase%2Credis%2Cdocker%2Cterraform%2Clinux%2Cpowershell%2Cbash%2Cgit%2Cgithubactions%2Ccloudflare&perline=13&theme=dark" alt="Backend, Database, Cloud and Tooling" />
 </picture>
 
 <br />
