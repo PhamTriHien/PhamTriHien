@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 194" width="584" height="194" role="img" aria-label="movie-platform — Cross-platform movie streaming suite with 21 live sources &amp; Vietsub">
+  <defs>
+    <clipPath id="card-clip"><rect x="2" y="2" width="580" height="190" rx="20" /></clipPath>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#FF2E93;#A855F7" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#FF2E93">
+        <animate attributeName="stop-color" values="#FF2E93;#A855F7;#FF2E93" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    
+    <filter id="card-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    
+    <filter id="card-orb" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="38" />
+    </filter>
+    <linearGradient id="card-bevel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="icon-tile-clip"><rect x="0" y="0" width="40" height="40" rx="12" /></clipPath>
+    <style>
+      .card-beam {
+        stroke-dasharray: 140 1420;
+        animation: cardOrbit 7.5s linear infinite;
+      }
+      @keyframes cardOrbit {
+        from { stroke-dashoffset: 1560; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="2" y="2" width="580" height="190" rx="20" fill="#0B1020" />
+    <g filter="url(#card-orb)" opacity="0.3">
+      <circle cx="510" cy="36" r="88" fill="#A855F7" />
+      <circle cx="80" cy="176" r="80" fill="#FF2E93" />
+    </g>
+
+    <!-- Top Animated Gradient Ribbon & 3D Glassmorphic Inner Bevel -->
+    <rect x="2" y="2" width="580" height="4.5" fill="url(#accent-grad)" />
+    <rect x="2" y="6.5" width="580" height="22" fill="url(#card-bevel)" opacity="0.65" />
+
+    <!-- Subtle Floating 3D Shaded Isometric Accent Cube -->
+    
+    <g opacity="0.32">
+      <polygon points="528,111.0 537.5,116.5 528,122 518.5,116.5" fill="#A855F7" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" />
+      <polygon points="518.5,116.5 528,122 528,133.0 518.5,127.5" fill="#FF2E93" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" />
+      <polygon points="537.5,116.5 528,122 528,133.0 537.5,127.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" />
+    </g>
+
+    <!-- Icon Tile with 3D Glossy Diagonal Reflection -->
+    <g transform="translate(24, 24)">
+      <rect x="0" y="0" width="40" height="40" rx="12" fill="#10172B" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1.3" />
+      <g clip-path="url(#icon-tile-clip)">
+        <polygon points="-4,26 24,-4 36,-4 -4,38" fill="#FFFFFF" opacity="0.1" />
+      </g>
+      <rect x="10" y="12" width="20" height="17" rx="3" fill="none" stroke="#A855F7" stroke-width="2.1" /><line x1="15" y1="12" x2="15" y2="29" stroke="#A855F7" stroke-width="1.7" /><line x1="25" y1="12" x2="25" y2="29" stroke="#A855F7" stroke-width="1.7" /><line x1="10" y1="17.5" x2="30" y2="17.5" stroke="#A855F7" stroke-width="1.5" /><line x1="10" y1="23.5" x2="30" y2="23.5" stroke="#A855F7" stroke-width="1.5" />
+    </g>
+
+    <!-- Repo Title -->
+    <text x="78" y="42" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19.5" font-weight="800" letter-spacing="-0.2">movie-platform</text>
+    <text x="78" y="61" fill="#A855F7" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">github.com/PhamTriHien/movie-platform</text>
+
+    <!-- Category Pill -->
+    <rect x="452" y="26" width="108" height="24" rx="12" fill="#131C33" stroke="#FF2E93" stroke-opacity="0.6" stroke-width="1.1" />
+    <circle cx="464" cy="38" r="3.4" fill="#FF2E93">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="474" y="42" fill="#F8FAFC" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.5">FULL-STACK</text>
+
+    <!-- Tagline -->
+    <text x="24" y="92" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500">Cross-platform movie streaming suite with 21 live sources &amp; Vietsub</text>
+
+    <!-- Feature Chips -->
+    
+      <g transform="translate(24, 110)">
+        <rect x="0" y="0" width="89" height="25" rx="8" fill="#10172B" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1" />
+        <text x="44.5" y="16.5" text-anchor="middle" fill="#CBD5E1" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">Flutter 3</text>
+      </g>
+      <g transform="translate(123, 110)">
+        <rect x="0" y="0" width="118" height="25" rx="8" fill="#10172B" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1" />
+        <text x="59.0" y="16.5" text-anchor="middle" fill="#CBD5E1" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">Express 5 API</text>
+      </g>
+      <g transform="translate(251, 110)">
+        <rect x="0" y="0" width="125" height="25" rx="8" fill="#10172B" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1" />
+        <text x="62.5" y="16.5" text-anchor="middle" fill="#CBD5E1" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">HLS · Widevine</text>
+      </g>
+
+    <!-- Footer Hairline + Live GitHub Metadata -->
+    <line x1="24" y1="150" x2="560" y2="150" stroke="#18223A" stroke-width="1.1" />
+    <circle cx="31" cy="171" r="5" fill="#00B4AB" />
+    <text x="43" y="175" fill="#F8FAFC" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">Dart</text>
+
+    <text x="152" y="175" fill="#FFB800" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">★ 0</text>
+    <text x="218" y="175" fill="#8B9DC3" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">⑂ 0</text>
+    <text x="284" y="175" fill="#8B9DC3" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Updated Dec 2026</text>
+
+    <text x="560" y="175" text-anchor="end" fill="url(#accent-grad)" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">Explore →</text>
+  </g>
+
+  <rect x="2" y="2" width="580" height="190" rx="20" fill="none" stroke="#1F2A48" stroke-width="1.4" />
+  <rect x="2" y="2" width="580" height="190" rx="20" fill="none" stroke="url(#accent-grad)" stroke-width="2.2" class="card-beam" filter="url(#card-glow)" />
+</svg>

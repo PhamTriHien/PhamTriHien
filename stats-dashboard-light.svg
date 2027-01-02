@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 338" width="1200" height="338" role="img" aria-label="PhamTriHien live GitHub statistics and top languages dashboard">
+  <defs>
+    
+    <linearGradient id="dash-prism" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2">
+        <animate attributeName="stop-color" values="#0891B2;#7C3AED;#DB2777;#D97706;#059669;#0891B2" dur="9s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="35%" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#DB2777;#D97706;#059669;#0891B2;#7C3AED" dur="9s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="70%" stop-color="#DB2777">
+        <animate attributeName="stop-color" values="#DB2777;#D97706;#059669;#0891B2;#7C3AED;#DB2777" dur="9s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#D97706">
+        <animate attributeName="stop-color" values="#D97706;#059669;#0891B2;#7C3AED;#DB2777;#D97706" dur="9s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    
+    <linearGradient id="dash-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0891B2">
+        <animate attributeName="stop-color" values="#0891B2;#7C3AED;#DB2777;#D97706;#059669;#0891B2" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="35%" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#DB2777;#D97706;#059669;#0891B2;#7C3AED" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="70%" stop-color="#DB2777">
+        <animate attributeName="stop-color" values="#DB2777;#D97706;#059669;#0891B2;#7C3AED;#DB2777" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#D97706">
+        <animate attributeName="stop-color" values="#D97706;#059669;#0891B2;#7C3AED;#DB2777;#D97706" dur="7s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    
+    <filter id="dash-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    
+    <filter id="dash-orb" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="42" />
+    </filter>
+    <clipPath id="left-card-clip"><rect x="2" y="2" width="584" height="334" rx="22" /></clipPath>
+    <clipPath id="right-card-clip"><rect x="614" y="2" width="584" height="334" rx="22" /></clipPath>
+    <clipPath id="lang-bar-clip"><rect x="0" y="0" width="532" height="14" rx="7" /></clipPath>
+    <linearGradient id="sheen-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .sheen-sweep { animation: sweepX 3.6s ease-in-out infinite; }
+      @keyframes sweepX {
+        0% { transform: translateX(-120px); }
+        100% { transform: translateX(620px); }
+      }
+      .live-dot { animation: livePulse 2s ease-in-out infinite; }
+      @keyframes livePulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <!-- LEFT PANEL: LIVE GITHUB TELEMETRY -->
+  <g clip-path="url(#left-card-clip)">
+    <rect x="2" y="2" width="584" height="334" rx="22" fill="#FFFFFF" />
+    <g filter="url(#dash-orb)" opacity="0.14">
+      <circle cx="95" cy="240" r="110" fill="#0891B2" />
+      <circle cx="490" cy="65" r="95" fill="#DB2777" />
+    </g>
+    <rect x="2" y="2" width="584" height="4" fill="url(#dash-prism)" />
+
+    <text x="28" y="42" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="0.3">LIVE GITHUB TELEMETRY</text>
+    <rect x="478" y="22" width="84" height="26" rx="13" fill="#EEF2FF" stroke="#059669" stroke-opacity="0.6" stroke-width="1.1" />
+    <circle cx="494" cy="35" r="4" fill="#059669" class="live-dot" />
+    <text x="506" y="39" fill="#059669" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">SYNCED</text>
+
+    <!-- Animated 3D Multi-Axis Gyroscope Contribution Gauge -->
+    <g transform="translate(106, 194)">
+      <g transform="rotate(-26)">
+        <ellipse cx="0" cy="0" rx="86" ry="26" fill="none" stroke="#0891B2" stroke-width="1.6" opacity="0.62" filter="" />
+        <circle r="3.8" fill="#0891B2" filter="url(#dash-glow)">
+          <animateMotion dur="4.6s" repeatCount="indefinite" path="M -86 0 A 86 26 0 1 1 86 0 A 86 26 0 1 1 -86 0" />
+        </circle>
+      </g>
+      <g transform="rotate(28)">
+        <ellipse cx="0" cy="0" rx="86" ry="26" fill="none" stroke="#DB2777" stroke-width="1.6" opacity="0.58" filter="" />
+        <circle r="3.5" fill="#DB2777" filter="url(#dash-glow)">
+          <animateMotion dur="5.8s" repeatCount="indefinite" path="M 86 0 A 86 26 0 1 1 -86 0 A 86 26 0 1 1 86 0" />
+        </circle>
+      </g>
+      <circle cx="0" cy="0" r="78" fill="none" stroke="url(#dash-ring)" stroke-width="1.3" stroke-dasharray="5 8" opacity="0.55">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="26s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="64" fill="none" stroke="#E2E8F0" stroke-width="11" />
+      <circle cx="0" cy="0" r="64" fill="none" stroke="url(#dash-ring)" stroke-width="11" stroke-linecap="round"
+        stroke-dasharray="402.1" stroke-dashoffset="24.1"
+        transform="rotate(-90)" filter="" />
+      <circle cx="0" cy="0" r="55" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F8" stroke-width="1" />
+      <text x="0" y="4" text-anchor="middle" fill="url(#dash-prism)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="900">682</text>
+      <text x="0" y="24" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9">CONTRIBS / 1Y</text>
+    </g>
+
+    
+      <g transform="translate(210, 78)">
+        <rect x="0" y="0" width="168" height="66" rx="13" fill="#F3F6FF" stroke="#E2E8F8" stroke-width="1.2" />
+        <line x1="12" y1="1.2" x2="156" y2="1.2" stroke="rgba(255,255,255,0.75)" stroke-width="1.2" stroke-linecap="round" />
+        <rect x="0" y="12" width="3.5" height="42" rx="1.8" fill="#0891B2" />
+        <text x="15" y="21" fill="#64748B" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">COMMITS (1Y)</text>
+        <text x="15" y="45" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">644</text>
+        <text x="156" y="45" text-anchor="end" fill="#0891B2" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">692 all-time</text>
+      </g>
+      <g transform="translate(390, 78)">
+        <rect x="0" y="0" width="168" height="66" rx="13" fill="#F3F6FF" stroke="#E2E8F8" stroke-width="1.2" />
+        <line x1="12" y1="1.2" x2="156" y2="1.2" stroke="rgba(255,255,255,0.75)" stroke-width="1.2" stroke-linecap="round" />
+        <rect x="0" y="12" width="3.5" height="42" rx="1.8" fill="#DB2777" />
+        <text x="15" y="21" fill="#64748B" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">ACTIVE STREAK</text>
+        <text x="15" y="45" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">0d</text>
+        <text x="156" y="45" text-anchor="end" fill="#DB2777" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Longest 19d</text>
+      </g>
+      <g transform="translate(210, 156)">
+        <rect x="0" y="0" width="168" height="66" rx="13" fill="#F3F6FF" stroke="#E2E8F8" stroke-width="1.2" />
+        <line x1="12" y1="1.2" x2="156" y2="1.2" stroke="rgba(255,255,255,0.75)" stroke-width="1.2" stroke-linecap="round" />
+        <rect x="0" y="12" width="3.5" height="42" rx="1.8" fill="#7C3AED" />
+        <text x="15" y="21" fill="#64748B" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">PUBLIC REPOS</text>
+        <text x="15" y="45" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">31</text>
+        <text x="156" y="45" text-anchor="end" fill="#7C3AED" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">27 original</text>
+      </g>
+      <g transform="translate(390, 156)">
+        <rect x="0" y="0" width="168" height="66" rx="13" fill="#F3F6FF" stroke="#E2E8F8" stroke-width="1.2" />
+        <line x1="12" y1="1.2" x2="156" y2="1.2" stroke="rgba(255,255,255,0.75)" stroke-width="1.2" stroke-linecap="round" />
+        <rect x="0" y="12" width="3.5" height="42" rx="1.8" fill="#D97706" />
+        <text x="15" y="21" fill="#64748B" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">STARS &amp; FORKS</text>
+        <text x="15" y="45" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">14 ★</text>
+        <text x="156" y="45" text-anchor="end" fill="#D97706" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">4 forks</text>
+      </g>
+      <g transform="translate(210, 234)">
+        <rect x="0" y="0" width="168" height="66" rx="13" fill="#F3F6FF" stroke="#E2E8F8" stroke-width="1.2" />
+        <line x1="12" y1="1.2" x2="156" y2="1.2" stroke="rgba(255,255,255,0.75)" stroke-width="1.2" stroke-linecap="round" />
+        <rect x="0" y="12" width="3.5" height="42" rx="1.8" fill="#059669" />
+        <text x="15" y="21" fill="#64748B" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">30-DAY PULSE</text>
+        <text x="15" y="45" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">266</text>
+        <text x="156" y="45" text-anchor="end" fill="#059669" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">recent acts</text>
+      </g>
+      <g transform="translate(390, 234)">
+        <rect x="0" y="0" width="168" height="66" rx="13" fill="#F3F6FF" stroke="#E2E8F8" stroke-width="1.2" />
+        <line x1="12" y1="1.2" x2="156" y2="1.2" stroke="rgba(255,255,255,0.75)" stroke-width="1.2" stroke-linecap="round" />
+        <rect x="0" y="12" width="3.5" height="42" rx="1.8" fill="#EA580C" />
+        <text x="15" y="21" fill="#64748B" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">PULL REQUESTS</text>
+        <text x="15" y="45" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">9</text>
+        <text x="156" y="45" text-anchor="end" fill="#EA580C" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">merged / open</text>
+      </g>
+  </g>
+  <rect x="2" y="2" width="584" height="334" rx="22" fill="none" stroke="#D8E1F5" stroke-width="1.5" />
+
+  <!-- RIGHT PANEL: TOP LANGUAGES PRISM MATRIX -->
+  <g clip-path="url(#right-card-clip)">
+    <rect x="614" y="2" width="584" height="334" rx="22" fill="#FFFFFF" />
+    <g filter="url(#dash-orb)" opacity="0.14">
+      <circle cx="715" cy="70" r="105" fill="#7C3AED" />
+      <circle cx="1115" cy="275" r="110" fill="#D97706" />
+    </g>
+    <rect x="614" y="2" width="584" height="4" fill="url(#dash-prism)" />
+
+    <g transform="translate(614, 0)">
+      <text x="28" y="42" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="0.3">TOP LANGUAGES MATRIX</text>
+      <rect x="444" y="22" width="114" height="26" rx="13" fill="#EEF2FF" stroke="#7C3AED" stroke-opacity="0.6" stroke-width="1.1" />
+      <text x="501" y="39" text-anchor="middle" fill="#7C3AED" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">26 LANGUAGES</text>
+
+      <!-- Segmented Rainbow Bar + Glossy Sweep -->
+      <g transform="translate(28, 72)" clip-path="url(#lang-bar-clip)">
+        <rect x="0" y="0" width="532" height="14" fill="#E2E8F0" />
+        <rect x="0.0" y="0" width="245.3" height="14" fill="#dea584" /><rect x="244.5" y="0" width="93.7" height="14" fill="#00B4AB" /><rect x="337.4" y="0" width="77.8" height="14" fill="#7355dd" /><rect x="414.4" y="0" width="46.6" height="14" fill="#f1e05a" /><rect x="460.2" y="0" width="35.3" height="14" fill="#555555" /><rect x="494.8" y="0" width="20.8" height="14" fill="#3178c6" /><rect x="514.7" y="0" width="9.6" height="14" fill="#3572A5" /><rect x="523.5" y="0" width="9.3" height="14" fill="#336790" />
+        <rect x="0" y="0" width="90" height="14" fill="url(#sheen-grad)" class="sheen-sweep" />
+      </g>
+
+      
+      <g transform="translate(28, 114)">
+        <circle cx="6" cy="9" r="4.8" fill="#dea584" />
+        <text x="19" y="13" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">Rust</text>
+        <text x="254" y="13" text-anchor="end" fill="#334155" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">43.6%</text>
+        <rect x="0" y="23" width="254" height="8.5" rx="4.25" fill="#E2E8F0" />
+        <rect x="0" y="23" width="111" height="8.5" rx="4.25" fill="#dea584">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="3.20s" repeatCount="indefinite" />
+        </rect>
+        <rect x="2" y="23.8" width="107" height="2.8" rx="1.4" fill="#FFFFFF" opacity="0.42" />
+      </g>
+      <g transform="translate(302, 114)">
+        <circle cx="6" cy="9" r="4.8" fill="#00B4AB" />
+        <text x="19" y="13" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">Dart</text>
+        <text x="254" y="13" text-anchor="end" fill="#334155" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">16.6%</text>
+        <rect x="0" y="23" width="254" height="8.5" rx="4.25" fill="#E2E8F0" />
+        <rect x="0" y="23" width="42" height="8.5" rx="4.25" fill="#00B4AB">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="3.55s" repeatCount="indefinite" />
+        </rect>
+        <rect x="2" y="23.8" width="38" height="2.8" rx="1.4" fill="#FFFFFF" opacity="0.42" />
+      </g>
+      <g transform="translate(28, 165)">
+        <circle cx="6" cy="9" r="4.8" fill="#7355dd" />
+        <text x="19" y="13" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">C#</text>
+        <text x="254" y="13" text-anchor="end" fill="#334155" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">13.7%</text>
+        <rect x="0" y="23" width="254" height="8.5" rx="4.25" fill="#E2E8F0" />
+        <rect x="0" y="23" width="35" height="8.5" rx="4.25" fill="#7355dd">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="3.90s" repeatCount="indefinite" />
+        </rect>
+        <rect x="2" y="23.8" width="31" height="2.8" rx="1.4" fill="#FFFFFF" opacity="0.42" />
+      </g>
+      <g transform="translate(302, 165)">
+        <circle cx="6" cy="9" r="4.8" fill="#f1e05a" />
+        <text x="19" y="13" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">JavaScript</text>
+        <text x="254" y="13" text-anchor="end" fill="#334155" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">8.2%</text>
+        <rect x="0" y="23" width="254" height="8.5" rx="4.25" fill="#E2E8F0" />
+        <rect x="0" y="23" width="21" height="8.5" rx="4.25" fill="#f1e05a">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="4.25s" repeatCount="indefinite" />
+        </rect>
+        <rect x="2" y="23.8" width="17" height="2.8" rx="1.4" fill="#FFFFFF" opacity="0.42" />
+      </g>
+      <g transform="translate(28, 216)">
+        <circle cx="6" cy="9" r="4.8" fill="#555555" />
+        <text x="19" y="13" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">C</text>
+        <text x="254" y="13" text-anchor="end" fill="#334155" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">6.2%</text>
+        <rect x="0" y="23" width="254" height="8.5" rx="4.25" fill="#E2E8F0" />
+        <rect x="0" y="23" width="16" height="8.5" rx="4.25" fill="#555555">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="4.60s" repeatCount="indefinite" />
+        </rect>
+        <rect x="2" y="23.8" width="12" height="2.8" rx="1.4" fill="#FFFFFF" opacity="0.42" />
+      </g>
+      <g transform="translate(302, 216)">
+        <circle cx="6" cy="9" r="4.8" fill="#3178c6" />
+        <text x="19" y="13" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">TypeScript</text>
+        <text x="254" y="13" text-anchor="end" fill="#334155" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">3.6%</text>
+        <rect x="0" y="23" width="254" height="8.5" rx="4.25" fill="#E2E8F0" />
+        <rect x="0" y="23" width="10" height="8.5" rx="4.25" fill="#3178c6">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="4.95s" repeatCount="indefinite" />
+        </rect>
+        <rect x="2" y="23.8" width="6" height="2.8" rx="1.4" fill="#FFFFFF" opacity="0.42" />
+      </g>
+      <g transform="translate(28, 267)">
+        <circle cx="6" cy="9" r="4.8" fill="#3572A5" />
+        <text x="19" y="13" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">Python</text>
+        <text x="254" y="13" text-anchor="end" fill="#334155" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">1.6%</text>
+        <rect x="0" y="23" width="254" height="8.5" rx="4.25" fill="#E2E8F0" />
+        <rect x="0" y="23" width="10" height="8.5" rx="4.25" fill="#3572A5">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="5.30s" repeatCount="indefinite" />
+        </rect>
+        <rect x="2" y="23.8" width="6" height="2.8" rx="1.4" fill="#FFFFFF" opacity="0.42" />
+      </g>
+      <g transform="translate(302, 267)">
+        <circle cx="6" cy="9" r="4.8" fill="#336790" />
+        <text x="19" y="13" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">PLpgSQL</text>
+        <text x="254" y="13" text-anchor="end" fill="#334155" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">1.5%</text>
+        <rect x="0" y="23" width="254" height="8.5" rx="4.25" fill="#E2E8F0" />
+        <rect x="0" y="23" width="10" height="8.5" rx="4.25" fill="#336790">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="5.65s" repeatCount="indefinite" />
+        </rect>
+        <rect x="2" y="23.8" width="6" height="2.8" rx="1.4" fill="#FFFFFF" opacity="0.42" />
+      </g>
+    </g>
+  </g>
+  <rect x="614" y="2" width="584" height="334" rx="22" fill="none" stroke="#D8E1F5" stroke-width="1.5" />
+</svg>
